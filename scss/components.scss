@@ -1,0 +1,33 @@
+.nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 5;
+  color: $white;
+  background: rgba($color: #000, $alpha: 0.6);
+  height: 52px;
+  align-items: center;
+  padding: 0 5%;
+  backdrop-filter: blur(7px);
+  box-shadow: $shadow-md;
+}
+.nav-bar-title {
+  font-size: $text-lg;
+  font-weight: $font-semibold;
+}
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  a {
+    transition: color 150ms ease;
+    color: $neutral-400;
+    font-size: $text-sm;
+    text-decoration: none;
+    &:hover {
+      color: $white;
+    }
+  }
+}
