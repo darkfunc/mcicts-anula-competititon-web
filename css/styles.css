@@ -281,7 +281,7 @@ About section ended
     display: flex;
     flex-direction: row; }
     .fields-section .item .item-text {
-      padding: 6px 0 6px 6px;
+      padding: 8px 0 6px 6px;
       color: #a3a3a3; }
   .fields-section .fields-container > .item {
     margin: 70px auto; }
