@@ -36,10 +36,3 @@ yearElms.forEach(el=>{
     el.innerHTML = new Date().getFullYear()
 })
 
-let $ = document.querySelectorAll('.mcicts')
-$.forEach($$=>{
-    if($$.innerHTML!=="MCICTS"){
-        location.href="/pages/404.html"
-    }
-})
-
