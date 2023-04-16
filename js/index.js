@@ -16,18 +16,18 @@ class TypingAnime{
     async type(){
   
         let i=0
-        while(i<5){
+        while(i<this.arr.length){
             await new Promise(resolve=> setTimeout(resolve, this.delay))
             this.element.innerText = this.arr[i]
             i++
-            if(i==4){
+            if(i==this.arr.length){
                 i=0
             }
         } 
     }
 }
 
-const typingAnime = new TypingAnime(['society','healthcare','education', 'finance', "government", 'agriculture'], document.querySelector('.typing-anime'), 2500)
+const typingAnime = new TypingAnime(['society','healthcare','finance', 'agriculture', 'education', 'government'], document.querySelector('.typing-anime'), 3500)
 typingAnime.type()
 
 let yearElms = document.querySelectorAll('.year')
