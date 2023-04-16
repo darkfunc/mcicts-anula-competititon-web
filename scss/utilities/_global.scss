@@ -1,3 +1,13 @@
 .text-blue {
   color: $blue-400;
 }
+.text-yellow{
+	color:$yellow-400;
+}
+.hidden{
+  display: none !important;
+  visibility: hidden !important;
+}
+.flex{
+  display: flex !important;
+}

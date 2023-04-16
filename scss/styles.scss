@@ -15,10 +15,11 @@ body {
 
 @import "./components.scss";
 @import "./utilities/global";
+@import "./responsive.scss";
 
 .home-hero {
   width: 100%;
-  height: 80vh;
+  height: 85vh;
   position: relative;
 }
 .home-hero-bg {
@@ -30,60 +31,39 @@ body {
   top: 0;
   left: 0;
 }
-.home-hero-content {
-  z-index: 1;
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: 100%;
+.home-hero-content{
+  display: flex;
   width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  display: flex;
-  color: $white;
+  height: 100%;
+  position: absolute;
+  top: 100px;
   flex-direction: column;
-}
-.text-label {
-  border-radius: 999px;
-  background-color: $blue-950;
-  padding: 5px 20px;
-  font-size: $text-sm;
-}
+  left: 0;
+  z-index: 9;
+  padding: 100px;
 
-$duration-per-hero-use-item: 3;
-$hero-use-item-count: 4;
-
-.home-hero-title {
-  font-size: $text-7xl;
-  text-align: center;
-  font-weight: $font-semibold;
-  .uses {
-    position: relative;
-    margin-top: -30px;
-    div {
-      color: $blue-400;
-      position: absolute;
-      top: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      opacity: 0;
-      @for $i from 1 through $hero-use-item-count {
-        &:nth-child(#{$i}) {
-          animation: homeHeroTitle #{$hero-use-item-count * $duration-per-hero-use-item}s infinite;
-          animation-delay: #{($i - 1) * $duration-per-hero-use-item}s;
-        }
-      }
+  .home-hero-title{
+    color: $white;
+    text-transform: uppercase;
+    font-size: $text-4xl;
+    margin: 0;
+    span{
+      color: $yellow-400;
     }
   }
-}
-@keyframes homeHeroTitle {
-  0%,
-  100%,
-  #{100 / ($hero-use-item-count - 1) - 5}% {
-    opacity: 0;
+  .home-hero-para{
+     color: $white;
+     font-size: $text-sm;
+     max-width: 60%;
   }
-  #{100 / $hero-use-item-count}% {
-    opacity: 1;
+  .home-hero-button{
+    width: 120px;
+    height: 30px;
+    background: $yellow-400;
+    color: $black;
+    border: none;
+    font-weight: $font-bold;
+    margin-top: 10px;
   }
 }
+

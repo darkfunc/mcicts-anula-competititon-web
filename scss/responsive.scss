@@ -1,0 +1,39 @@
+
+@media screen and (max-width:650px) {
+    .home-hero-content{
+       padding: 100px 30px !important;
+       text-align: center;
+    
+       .home-hero-para{
+        width: 100% !important;
+        max-width: none !important;
+       }
+       .home-hero-button{
+        margin: 10px auto;
+      }
+    }
+  }
+  @media  screen and (max-width:810px) {
+    .nav-links{
+        display: none;
+      }
+      .hamburger-btn{
+        display: flex;
+        &.close{
+          display: flex;
+          .hamburger-center{
+            display: none;
+            
+            // display: none;
+          }
+          .hamburger-top{
+           rotate: 45deg;
+            transform: translateY(5px);
+          }
+          .hamburger-bottom{
+            rotate: -45deg;
+            transform: translateY(-5px);
+          }
+        }
+      }
+  }
