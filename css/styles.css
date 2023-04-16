@@ -9,6 +9,26 @@ body {
 * {
   box-sizing: border-box; }
 
+a {
+  text-decoration: none;
+  color: inherit; }
+
+button, a {
+  cursor: pointer !important; }
+
+.text-blue {
+  color: #60a5fa; }
+
+.text-yellow {
+  color: #facc15; }
+
+.hidden {
+  display: none !important;
+  visibility: hidden !important; }
+
+.flex {
+  display: flex !important; }
+
 .nav-bar {
   position: fixed;
   top: 0;
@@ -77,19 +97,6 @@ body {
     text-decoration: none; }
     .mobile-menu a:hover {
       color: #fff; }
-
-.text-blue {
-  color: #60a5fa; }
-
-.text-yellow {
-  color: #facc15; }
-
-.hidden {
-  display: none !important;
-  visibility: hidden !important; }
-
-.flex {
-  display: flex !important; }
 
 @media screen and (max-width: 650px) {
   .home-hero-content {
