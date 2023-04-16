@@ -32,9 +32,6 @@ class TypingAnime{
 const typingAnime = new TypingAnime(['society','healthcare','finance', 'agriculture', 'education', 'government'], document.querySelector('.typing-anime'), 3500)
 typingAnime.type()
 
-let yearElms = document.querySelectorAll('.year')
+let yearElms = document.querySelector('.year')
 
-yearElms.forEach(el=>{
-    el.innerHTML = new Date().getFullYear()
-})
-
+yearElms.innerText = new Date().getFullYear()

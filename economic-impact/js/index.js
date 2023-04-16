@@ -1,8 +1,6 @@
-let yearElms = document.querySelectorAll('.year')
+let yearElms = document.querySelector('.year')
 
-yearElms.forEach(el=>{
-    el.innerHTML = new Date().getFullYear()
-})
+yearElms.innerText= new Date().getFullYear()
 
 const hamburgerButton = document.querySelector('.hamburger-btn')
 const menu = document.querySelector('.mobile-menu')
