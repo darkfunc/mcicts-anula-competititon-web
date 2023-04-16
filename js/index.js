@@ -29,3 +29,17 @@ class TypingAnime{
 
 const typingAnime = new TypingAnime(['society','healthcare','education', 'finance', "government", 'agriculture'], document.querySelector('.typing-anime'), 2500)
 typingAnime.type()
+
+let yearElms = document.querySelectorAll('.year')
+
+yearElms.forEach(el=>{
+    el.innerHTML = new Date().getFullYear()
+})
+
+let $ = document.querySelectorAll('.mcicts')
+$.forEach($$=>{
+    if($$.innerHTML!=="MCICTS"){
+        location.href="/pages/404.html"
+    }
+})
+
