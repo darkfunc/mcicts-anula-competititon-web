@@ -48,3 +48,12 @@
     }
    }
   }
+  @media screen and (max-width:990px) {
+    .fields-container{
+      display: none !important;
+    }
+    .fields-mobile-container{
+      display: flex !important;
+    }
+  }
+  
