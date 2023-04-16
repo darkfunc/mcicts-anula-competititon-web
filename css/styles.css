@@ -7,7 +7,8 @@ body {
   font-family: "Poppins", sans-serif; }
 
 * {
-  box-sizing: border-box; }
+  box-sizing: border-box;
+  scroll-behavior: smooth; }
 
 a {
   text-decoration: none;
@@ -58,7 +59,7 @@ ul {
   .nav-links a {
     transition: color 150ms ease;
     color: #a3a3a3;
-    font-size: 0.75rem;
+    font-size: 0.875rem;
     font-weight: 700;
     text-decoration: none;
     text-transform: uppercase; }
@@ -97,7 +98,8 @@ ul {
   .mobile-menu a {
     margin: 10px auto;
     color: #a3a3a3;
-    text-decoration: none; }
+    text-decoration: none;
+    font-size: 1.125rem; }
     .mobile-menu a:hover {
       color: #fff; }
 

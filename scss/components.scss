@@ -25,7 +25,7 @@
   a {
     transition: color 150ms ease;
     color: $neutral-400;
-    font-size: $text-xs;
+    font-size: $text-sm;
     font-weight:$font-bold;
     text-decoration: none;
     text-transform:uppercase;
@@ -71,6 +71,7 @@
     margin: 10px auto;
     color: $neutral-400;
     text-decoration: none;
+    font-size: $text-lg;
 
     &:hover{
       color: $white;
