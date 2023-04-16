@@ -338,12 +338,16 @@ footer {
         color: #fff; }
       footer .main-content .quick-links ul li {
         color: #737373; }
+        footer .main-content .quick-links ul li:hover {
+          color: #a3a3a3; }
     footer .main-content .developed-by h3 {
       color: #fff; }
     footer .main-content .developed-by ul {
       list-style: none; }
       footer .main-content .developed-by ul li {
         color: #737373; }
+        footer .main-content .developed-by ul li:hover {
+          color: #a3a3a3; }
   footer .copyright {
     padding: 40px;
     text-align: center;
@@ -352,3 +356,5 @@ footer {
     footer .copyright a {
       color: #fff;
       font-weight: 700; }
+      footer .copyright a:hover {
+        text-decoration: underline; }
