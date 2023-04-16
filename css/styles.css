@@ -33,6 +33,9 @@ ul {
 .flex {
   display: flex !important; }
 
+.active {
+  color: #fff !important; }
+
 .nav-bar {
   position: fixed;
   top: 0;
