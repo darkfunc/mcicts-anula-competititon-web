@@ -55,3 +55,45 @@
   }
 }
 
+
+
+/*
+ About Section started
+*/
+.about-container {
+  width: 100%;
+  padding: 100px 30px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image {
+  width: 350px;
+  height: 250px;
+  background: $neutral-400;
+}
+
+.about-text {
+  width: 500px;
+  height: 300px;
+  padding: 0 40px;
+  transform: translateY(-15px);
+}
+
+.about-text h3 {
+  font-size: $text-2xl;
+  color: $white;
+}
+
+.about-text p {
+  font-size: $text-sm;
+  line-height: 20px;
+  color: $neutral-600;
+}
+
+/*
+About section ended
+*/
