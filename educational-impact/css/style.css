@@ -129,7 +129,7 @@ ul {
   color: #fff;
 }
 
-@media screen and (max-width: 810px) {
+@media screen and (max-width: 950px) {
   .nav-links {
     display: none;
   }

@@ -116,7 +116,7 @@ ul {
     .home-hero-content .home-hero-button {
       margin: 10px auto; } }
 
-@media screen and (max-width: 810px) {
+@media screen and (max-width: 950px) {
   .nav-links {
     display: none; }
   .hamburger-btn {
