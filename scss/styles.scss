@@ -67,7 +67,8 @@
   justify-content: center;
   align-items: center;
 
-  .about-image, .about-image img {
+  .about-image,
+  .about-image img {
     width: 350px;
     height: 250px;
     background: $neutral-400;
@@ -181,87 +182,83 @@ About section ended
     margin: 20px auto;
   }
 }
-footer{
+footer {
   display: flex;
   flex-direction: column;
   flex-wrap: wrap;
 
-
-  .main-content{
+  .main-content {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     padding-left: 40px;
 
-@for $i from 1 through 3 {
-   div:nth-child(#{$i}){
-    width: 33.333%;
-    padding: 20px;
-    flex-shrink: 0;
-   }   
-}
-
-.use-of-ict{
-  h1{
-    font-size: $text-2xl;
-    color: $white;
-
-    span{
-      color: $yellow-400;
+    @for $i from 1 through 3 {
+      div:nth-child(#{$i}) {
+        width: 33.333%;
+        padding: 20px;
+        flex-shrink: 0;
+      }
     }
-  }
-  p{
-    font-size: $text-sm;
-    color: $neutral-500;
-  }
-}
-.quick-links{
-  ul{
-    list-style: none;
-    
-    h3{
-      color: $white;
-    }
-    li{
-      color: $neutral-500;
 
-      a:hover{
-        color: $neutral-400;
+    .use-of-ict {
+      h1 {
+        font-size: $text-2xl;
+        color: $white;
+
+        span {
+          color: $yellow-400;
+        }
+      }
+      p {
+        font-size: $text-sm;
+        color: $neutral-500;
+      }
+    }
+    .quick-links {
+      ul {
+        list-style: none;
+
+        h3 {
+          color: $white;
+        }
+        li {
+          color: $neutral-500;
+
+          a:hover {
+            color: $neutral-400;
+          }
+        }
+      }
+    }
+    .developed-by {
+      h3 {
+        color: $white;
+      }
+      ul {
+        list-style: none;
+
+        li {
+          color: $neutral-500;
+
+          a:hover {
+            color: $neutral-400;
+          }
+        }
       }
     }
   }
-}
-.developed-by{
-  h3{
-    color: $white;
-  }
-  ul{
-    list-style: none;
-
-    li{
-      color: $neutral-500;
-
-      a:hover{
-        color: $neutral-400;
-      }
-    }
-  }
-}
-
-  }
-  .copyright{
+  .copyright {
     padding: 40px;
     text-align: center;
     color: $black;
     background: $yellow-400;
-    a{
+    a {
       color: $white;
       font-weight: $font-bold;
-      &:hover{
+      &:hover {
         text-decoration: underline;
       }
     }
   }
 }
-
-

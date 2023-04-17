@@ -26,34 +26,33 @@
     transition: color 150ms ease;
     color: $neutral-400;
     font-size: $text-sm;
-    font-weight:$font-bold;
+    font-weight: $font-bold;
     text-decoration: none;
-    text-transform:uppercase;
+    text-transform: uppercase;
     &:hover {
       color: $white;
     }
   }
 }
-.hamburger-btn{
- display: none;
- justify-content: space-between;
+.hamburger-btn {
+  display: none;
+  justify-content: space-between;
   flex-direction: column;
   background: transparent;
   border: none;
   cursor: pointer;
-  span{
+  span {
     width: 25px;
     height: 3px;
     background: $white;
     margin: 2px;
-    &.hamburger-center{
+    &.hamburger-center {
       width: 20px;
       margin-left: 7px;
     }
   }
-
 }
-.mobile-menu{
+.mobile-menu {
   display: flex;
   padding: 50px;
   position: absolute;
@@ -67,16 +66,14 @@
   justify-content: center;
   align-items: center;
 
-  a{
+  a {
     margin: 10px auto;
     color: $neutral-400;
     text-decoration: none;
     font-size: $text-lg;
 
-    &:hover{
+    &:hover {
       color: $white;
     }
   }
-  
 }
-

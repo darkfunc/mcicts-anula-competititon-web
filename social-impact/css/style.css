@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
 html,
 body {
   background-color: #171717;
@@ -17,7 +18,8 @@ a {
   color: inherit;
 }
 
-button, a {
+button,
+a {
   cursor: pointer !important;
 }
 
@@ -139,27 +141,34 @@ ul {
   .nav-links {
     display: none;
   }
+
   .hamburger-btn {
     display: flex;
   }
+
   .hamburger-btn.close {
     display: flex;
   }
+
   .hamburger-btn.close .hamburger-center {
     display: none;
   }
+
   .hamburger-btn.close .hamburger-top {
     rotate: 45deg;
     transform: translateY(5px);
   }
+
   .hamburger-btn.close .hamburger-bottom {
     rotate: -45deg;
     transform: translateY(-5px);
   }
+
   .home-hero .text-content {
     text-align: center;
   }
 }
+
 .home-hero {
   background-image: url("../images/social.jpg");
   width: 100%;
@@ -205,10 +214,12 @@ ul {
   0% {
     transform: translateY(-10px);
   }
+
   100% {
     transform: translateY(30px);
   }
 }
+
 /*
  About Section started
 */
@@ -222,7 +233,8 @@ ul {
   align-items: center;
 }
 
-.about-container .about-image, .about-container .about-image img {
+.about-container .about-image,
+.about-container .about-image img {
   width: 350px;
   height: 250px;
   background: #a3a3a3;
@@ -327,4 +339,6 @@ footer .main-content div ul a:hover {
 .copyright a {
   color: #fff;
   font-weight: 800;
-}/*# sourceMappingURL=style.css.map */
+}
+
+/*# sourceMappingURL=style.css.map */

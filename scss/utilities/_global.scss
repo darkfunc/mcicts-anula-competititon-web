@@ -11,30 +11,31 @@ body {
   scroll-behavior: smooth;
 }
 
-a{
+a {
   text-decoration: none;
   color: inherit;
 }
-button, a{
+button,
+a {
   cursor: pointer !important;
 }
-ul{
+ul {
   padding-left: 0;
 }
 
 .text-blue {
   color: $blue-400;
 }
-.text-yellow{
-	color:$yellow-400;
+.text-yellow {
+  color: $yellow-400;
 }
-.hidden{
+.hidden {
   display: none !important;
   visibility: hidden !important;
 }
-.flex{
+.flex {
   display: flex !important;
 }
-.active{
+.active {
   color: $white !important;
 }
