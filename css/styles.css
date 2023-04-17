@@ -222,7 +222,7 @@ ul {
   flex-wrap: wrap;
   justify-content: center;
   align-items: center; }
-  .about-container .about-image {
+  .about-container .about-image, .about-container .about-image img {
     width: 350px;
     height: 250px;
     background: #a3a3a3; }
