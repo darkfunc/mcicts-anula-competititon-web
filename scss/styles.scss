@@ -262,3 +262,34 @@ footer {
     }
   }
 }
+.preloader-container{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px;
+  .preloader{
+    width: 140px;
+    height: 140px;
+    border-radius: 100%;
+    border: 16px solid rgba($color: $neutral-400, $alpha: 0.6);
+    border-top-color: $yellow-400 !important;
+    z-index: 9;
+    animation: preloader 1.3s infinite;
+  }
+  h1{
+    color: $yellow-400;
+    font-size: $text-2xl;
+    margin-top: 20px;
+  }
+}
+@keyframes preloader {
+  0%{
+    transform: rotate(-360deg);
+  }
+  100%{
+    transform: rotate(0);
+  }
+}
