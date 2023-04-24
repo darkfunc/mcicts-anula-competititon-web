@@ -46,7 +46,7 @@ By Mahanama College ICT Soiety, the website was created. Our website is unique, 
 - Video
 
   - [Pixabay](https://pixabay.com)
-    - Stock videos for home hero section background video
+    - Stock videos for home hero section background video.
 
 <br />
 
