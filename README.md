@@ -31,12 +31,12 @@ By Mahanama College ICT Soiety, the website was created. Our website is unique, 
 - Images
 
   - [Unsplash](https://unsplash.com/)
-  - This website provides copyright free images.
+    - This website provides copyright free images.
 
 - Video
 
- - [Pixbay](https://pixbay.com)
- - Stock videos for home hero section background video
+  - [Pixabay](https://pixabay.com)
+    - Stock videos for home hero section background video
 
 <br />
 
