@@ -1,11 +1,29 @@
 let typeIndex = 1;
-let typeArray = ["society", "healthcare", "finance", "agriculture", "education", "government"];
+let typeArray = [
+  "society",
+  "healthcare",
+  "finance",
+  "agriculture",
+  "education",
+  "government",
+];
+let links = [
+  "https://en.wikipedia.org/wiki/Society",
+  "https://en.wikipedia.org/wiki/Healthcare",
+  "https://en.wikipedia.org/wiki/Finance",
+  "https://en.wikipedia.org/wiki/Agriculture",
+  "https://en.wikipedia.org/wiki/Education",
+  "https://en.wikipedia.org/wiki/Government",
+];
+
 document.addEventListener("DOMContentLoaded", () => {
   let homeWords = document.querySelector(".typing-anime");
+  let learnMore = document?.getElementById("learn-more");
   setTimeout(() => {
     if (homeWords) {
       setInterval(() => {
         homeWords.innerHTML = typeArray[typeIndex];
+        learnMore.href = links[typeIndex];
         typeIndex++;
         if (typeIndex === typeArray.length) typeIndex = 0;
       }, 3500);
@@ -16,7 +34,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     if (document.querySelector(".preloader-container"))
       document.querySelector(".preloader-container").classList.add("hidden");
-    if (document.getElementById("container")) document.getElementById("container").classList.remove("hidden");
+    if (document.getElementById("container"))
+      document.getElementById("container").classList.remove("hidden");
   }, 1000);
 });
 
