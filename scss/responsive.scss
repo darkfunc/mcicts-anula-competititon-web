@@ -38,6 +38,14 @@
       }
     }
   }
+  .text-content{
+    text-align: center;
+    padding: 20px !important;
+
+    button{
+      margin: 0 auto;
+    }
+  }
 }
 @media screen and (max-width: 961px) {
   .about-container,
@@ -54,7 +62,7 @@
   .body-content {
     section {
       &:nth-child(even) {
-        flex-direction: column-reverse;
+        flex-direction: row-reverse;
       }
     }
   }

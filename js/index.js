@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     if (homeWords) {
       setInterval(() => {
-        elm.innerHTML = typeArray[typeIndex];
+        homeWords.innerHTML = typeArray[typeIndex];
         typeIndex++;
         if (typeIndex === typeArray.length) typeIndex = 0;
       }, 3500);
