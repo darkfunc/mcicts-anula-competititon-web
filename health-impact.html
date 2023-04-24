@@ -1,34 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/styles.css" />
-    <title>Healthcare Impact</title>
-  </head>
 
-  <body>
-    <nav class="nav-bar">
-      <div class="nav-bar-title">CONEXION<span class="text-yellow"> '23</span></div>
-      <div class="nav-links">
-        <a href="./index.html">Home</a>
-        <a href="./educational-impact.html">Educational</a>
-        <a href="./health-impact.html" class="active">Healthcare</a>
-        <a href="./economic-impact.html">Economic</a>
-        <a href="./environmental-impact.html">Environmental</a>
-        <a href="./political-impact.html">Political</a>
-        <a href="./social-impact.html">Social</a>
-      </div>
-      <button class="hamburger-btn">
-        <span class="hamburger-top"></span>
-        <span class="hamburger-center"></span>
-        <span class="hamburger-bottom"></span>
-      </button>
-    </nav>
-    <!-- Navigation bar Ended -->
-    <!-- Mobile Menu Started -->
-    <aside class="mobile-menu hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./static/images/favicon.ico" type="image/x-icon" />
+  <meta name="description" content="Technology impacts on health." />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <title>Healthcare Impact</title>
+</head>
+
+<body>
+  <nav class="nav-bar">
+    <div class="nav-bar-title">CONEXION<span class="text-yellow"> '23</span></div>
+    <div class="nav-links">
       <a href="./index.html">Home</a>
       <a href="./educational-impact.html">Educational</a>
       <a href="./health-impact.html" class="active">Healthcare</a>
@@ -36,98 +22,114 @@
       <a href="./environmental-impact.html">Environmental</a>
       <a href="./political-impact.html">Political</a>
       <a href="./social-impact.html">Social</a>
-    </aside>
-    <section class="home-hero" style="background-image: url('./static/images/health/home.jpg')">
-      <div class="text-content">
-        <h1>Technology impacts on Health</h1>
+    </div>
+    <button class="hamburger-btn">
+      <span class="hamburger-top"></span>
+      <span class="hamburger-center"></span>
+      <span class="hamburger-bottom"></span>
+    </button>
+  </nav>
+  <!-- Navigation bar Ended -->
+  <!-- Mobile Menu Started -->
+  <aside class="mobile-menu hidden">
+    <a href="./index.html">Home</a>
+    <a href="./educational-impact.html">Educational</a>
+    <a href="./health-impact.html" class="active">Healthcare</a>
+    <a href="./economic-impact.html">Economic</a>
+    <a href="./environmental-impact.html">Environmental</a>
+    <a href="./political-impact.html">Political</a>
+    <a href="./social-impact.html">Social</a>
+  </aside>
+  <section class="home-hero" style="background-image: url('./static/images/health/home.jpg')">
+    <div class="text-content">
+      <h1>Technology impacts on Health</h1>
+      <p>
+        Technology has had a significant impact on healthcare, with advancements in medical treatments and health
+        <br />
+        monitoring. However, there are also concerns over the negative effects of technology on physical and mental
+        health.
+      </p>
+      <button onclick="window.scrollTo(0, 500);">
+        <img src="./static/images/down-arrow.svg" alt="down-arrow" />
+      </button>
+    </div>
+  </section>
+  <div class="body-content">
+    <!-- About Section -->
+    <section class="inner-body-container">
+      <div class="inner-body-image">
+        <img src="./static/images/health/improved.jpg" alt="Medical procedures" />
+      </div>
+      <div class="inner-body-text">
+        <h3>Updated medical procedures</h3>
         <p>
-          Technology has had a significant impact on healthcare, with advancements in medical treatments and health
-          <br />
-          monitoring. However, there are also concerns over the negative effects of technology on physical and mental
-          health.
+          With the help of technology, new medications, medical gadgets, and surgical methods have all been developed,
+          making medical treatment significantly more advanced. These developments have improved patient outcomes and
+          many people's quality of life.
         </p>
-        <button onclick="window.scrollTo(0, 500);">
-          <img src="./static/images/down-arrow.svg" alt="down-arrow" />
-        </button>
       </div>
     </section>
-    <div class="body-content">
-      <!-- About Section -->
-      <section class="inner-body-container">
-        <div class="inner-body-image">
-          <img src="./static/images/health/improved.jpg" alt="Medical procedures" />
-        </div>
-        <div class="inner-body-text">
-          <h3>Updated medical procedures</h3>
-          <p>
-            With the help of technology, new medications, medical gadgets, and surgical methods have all been developed,
-            making medical treatment significantly more advanced. These developments have improved patient outcomes and
-            many people's quality of life.
-          </p>
-        </div>
-      </section>
-      <!-- About Section Ended -->
-      <!-- About Section -->
-      <section class="inner-body-container">
-        <div class="inner-body-text">
-          <h3>Health Monitoring</h3>
-          <p>
-            People may now check their health and fitness levels more easily thanks to wearable technology like fitness
-            trackers and smartwatches. People are now more motivated to take charge of their health, which has improved
-            health outcomes.
-          </p>
-        </div>
-        <div class="inner-body-image">
-          <img src="./static/images/health/health-monitering.jpg" alt="Health Monitoring" />
-        </div>
-      </section>
-      <!-- About Section Ended -->
-      <!-- About Section -->
-      <section class="inner-body-container">
-        <div class="inner-body-image">
-          <img src="./static/images/health/more-access.jpg" alt="More health access" />
-        </div>
-        <div class="inner-body-text">
-          <h3>More health access</h3>
-          <p>
-            Through telemedicine and online consultations, technology has also made it feasible for consumers to obtain
-            healthcare from a distance. People who live in distant or underdeveloped locations, as well as those who
-            find it difficult to leave their homes, now have easier access to healthcare.
-          </p>
-        </div>
-      </section>
-      <!-- About Section Ended -->
+    <!-- About Section Ended -->
+    <!-- About Section -->
+    <section class="inner-body-container">
+      <div class="inner-body-text">
+        <h3>Health Monitoring</h3>
+        <p>
+          People may now check their health and fitness levels more easily thanks to wearable technology like fitness
+          trackers and smartwatches. People are now more motivated to take charge of their health, which has improved
+          health outcomes.
+        </p>
+      </div>
+      <div class="inner-body-image">
+        <img src="./static/images/health/health-monitering.jpg" alt="Health Monitoring" />
+      </div>
+    </section>
+    <!-- About Section Ended -->
+    <!-- About Section -->
+    <section class="inner-body-container">
+      <div class="inner-body-image">
+        <img src="./static/images/health/more-access.jpg" alt="More health access" />
+      </div>
+      <div class="inner-body-text">
+        <h3>More health access</h3>
+        <p>
+          Through telemedicine and online consultations, technology has also made it feasible for consumers to obtain
+          healthcare from a distance. People who live in distant or underdeveloped locations, as well as those who
+          find it difficult to leave their homes, now have easier access to healthcare.
+        </p>
+      </div>
+    </section>
+    <!-- About Section Ended -->
+  </div>
+  <!-- Footer Started -->
+  <footer>
+    <div class="main-content">
+      <div class="use-of-ict">
+        <h1 style="text-transform: uppercase">
+          Technology and <br />
+          its effects on<span> society</span>
+        </h1>
+        <p>This site was developed by Mahanama College ICT Society for the CONEXION'23 ICT Competition.</p>
+      </div>
+      <div class="quick-links">
+        <ul>
+          <h3>Quick Links</h3>
+          <li><a style="text-transform: capitalize" href="./educational-impact.html"> education</a></li>
+          <li><a style="text-transform: capitalize" href="./social-impact.html"> social</a></li>
+          <li><a style="text-transform: capitalize" href="./economic-impact.html"> economic</a></li>
+          <li><a style="text-transform: capitalize" href="./environmental-impact.html"> environment</a></li>
+          <li><a style="text-transform: capitalize" href="./health-impact.html"> health</a></li>
+          <li><a style="text-transform: capitalize" href="./political-impact.html">politics</a></li>
+        </ul>
+      </div>
     </div>
-    <!-- Footer Started -->
-    <footer>
-      <div class="main-content">
-        <div class="use-of-ict">
-          <h1 style="text-transform: uppercase">
-            Technology and <br />
-            its effects on<span> society</span>
-          </h1>
-          <p>This site was developed by Mahanama College ICT Society for the CONEXION'23 ICT Competition.</p>
-        </div>
-        <div class="quick-links">
-          <ul>
-            <h3>Quick Links</h3>
-            <li><a style="text-transform: capitalize" href="./educational-impact.html"> education</a></li>
-            <li><a style="text-transform: capitalize" href="./social-impact.html"> social</a></li>
-            <li><a style="text-transform: capitalize" href="./economic-impact.html"> economic</a></li>
-            <li><a style="text-transform: capitalize" href="./environmental-impact.html"> environment</a></li>
-            <li><a style="text-transform: capitalize" href="./health-impact.html"> health</a></li>
-            <li><a style="text-transform: capitalize" href="./political-impact.html">politics</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="copyright">
-        <span
-          >&copy;<span class="year"></span> All rights reserved by
-          <a href="https://github.com/MCICTS" target="_blank" class="mcicts">MCICTS</a></span
-        >
-      </div>
-    </footer>
-    <!-- Footer Ended -->
-    <script src="./js/index.js"></script>
-  </body>
+    <div class="copyright">
+      <span>&copy;<span class="year"></span> All rights reserved by
+        <a href="https://www.facebook.com/mcicts.official/" target="_blank" class="mcicts">MCICTS</a></span>
+    </div>
+  </footer>
+  <!-- Footer Ended -->
+  <script src="./js/index.js"></script>
+</body>
+
 </html>
