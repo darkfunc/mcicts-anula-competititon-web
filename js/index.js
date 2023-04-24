@@ -1,19 +1,22 @@
 let typeIndex = 1;
 let typeArray = ["society", "healthcare", "finance", "agriculture", "education", "government"];
 document.addEventListener("DOMContentLoaded", () => {
+  let homeWords = document.querySelector(".typing-anime");
   setTimeout(() => {
-    setInterval(() => {
-      let elm = document.querySelector(".typing-anime");
-      elm.innerHTML = typeArray[typeIndex];
-      typeIndex++;
-      if (typeIndex === typeArray.length) typeIndex = 0;
-    }, 3500);
+    if (homeWords) {
+      setInterval(() => {
+        elm.innerHTML = typeArray[typeIndex];
+        typeIndex++;
+        if (typeIndex === typeArray.length) typeIndex = 0;
+      }, 3500);
+    }
     let vid = document.querySelector("#backvideo");
     if (vid) {
       vid.play();
     }
-    document.querySelector(".preloader-container").classList.add("hidden");
-    document.getElementById("container").classList.remove("hidden");
+    if (document.querySelector(".preloader-container"))
+      document.querySelector(".preloader-container").classList.add("hidden");
+    if (document.getElementById("container")) document.getElementById("container").classList.remove("hidden");
   }, 1000);
 });
 

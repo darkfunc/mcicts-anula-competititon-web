@@ -115,7 +115,9 @@ ul {
       width: 100% !important;
       max-width: none !important; }
     .home-hero-content .home-hero-button {
-      margin: 10px auto; } }
+      margin: 10px auto; }
+  .fields-item {
+    width: 100% !important; } }
 
 @media screen and (max-width: 950px) {
   .nav-links {
@@ -134,13 +136,19 @@ ul {
         transform: translateY(-5px); } }
 
 @media screen and (max-width: 961px) {
-  .about-container {
+  .about-container,
+  .inner-body-container {
     padding: 37px 10px !important; }
-    .about-container .about-text {
+    .about-container .about-text,
+    .about-container .inner-body-text,
+    .inner-body-container .about-text,
+    .inner-body-container .inner-body-text {
       text-align: center !important;
       margin-top: 30px;
       width: 100% !important;
-      height: 100% !important; } }
+      height: 100% !important; }
+  .body-content section:nth-child(even) {
+    flex-direction: column-reverse; } }
 
 @media screen and (max-width: 990px) {
   .fields-container {
@@ -268,7 +276,8 @@ About section ended
   border-radius: 8px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0), 0 2px 4px -2px rgba(0, 0, 0, 0);
   transition: all 0.3s ease;
-  opacity: 0.8; }
+  opacity: 0.8;
+  text-align: center; }
   .fields-item:hover {
     opacity: 1;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.7), 0 2px 4px -2px rgba(0, 0, 0, 0.7); }

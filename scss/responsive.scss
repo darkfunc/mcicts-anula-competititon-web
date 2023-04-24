@@ -11,6 +11,9 @@
       margin: 10px auto;
     }
   }
+  .fields-item {
+    width: 100% !important;
+  }
 }
 @media screen and (max-width: 950px) {
   .nav-links {
@@ -37,13 +40,22 @@
   }
 }
 @media screen and (max-width: 961px) {
-  .about-container {
+  .about-container,
+  .inner-body-container {
     padding: 37px 10px !important;
-    .about-text {
+    .about-text,
+    .inner-body-text {
       text-align: center !important;
       margin-top: 30px;
       width: 100% !important;
       height: 100% !important;
+    }
+  }
+  .body-content {
+    section {
+      &:nth-child(even) {
+        flex-direction: column-reverse;
+      }
     }
   }
 }
