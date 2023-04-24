@@ -177,26 +177,31 @@ ul {
 }
 
 .text-content {
-  position: absolute;
-  top: 100px;
-  left: 0;
-  padding: 100px;
+  width: 100%;
+  height: inherit;
+  padding: 0 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #000a;
 }
 
 .text-content h1 {
+  padding-top: 80px;
   font-size: 2.25rem;
+  margin: 0 !important;
   text-transform: uppercase;
   color: #fff;
 }
 
 .text-content p {
-  font-size: 1.125rem;
+  font-size: 0.875rem;
   color: #a3a3a3;
 }
 
 .text-content button {
-  width: 80px;
-  height: 80px;
+  width: 60px;
+  height: 60px;
   border-radius: 100%;
   background: transparent;
   border: none;
@@ -204,19 +209,19 @@ ul {
 }
 
 .text-content button img {
-  width: 80px;
-  height: 80px;
+  width: 60px;
+  height: 60px;
   border-radius: 100%;
   box-shadow: 0 0 18px #000, 0 0 18px #000;
 }
 
 @keyframes button-anime {
+  100%,
   0% {
-    transform: translateY(-10px);
+    transform: translateY(0);
   }
-
-  100% {
-    transform: translateY(30px);
+  50% {
+    transform: translateY(10px);
   }
 }
 
@@ -225,7 +230,7 @@ ul {
 */
 .about-container {
   width: 100%;
-  padding: 100px 30px;
+  padding: 50px 30px;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -240,9 +245,12 @@ ul {
   background: #a3a3a3;
 }
 
+.body-content section:nth-child(even) {
+  background-color: #262626;
+}
+
 .about-container .about-text {
   width: 500px;
-  height: 300px;
   padding: 0 40px;
   transform: translateY(-15px);
 }
@@ -261,27 +269,26 @@ ul {
 /*
 About section ended
 */
-.com-ct {
-  background-image: url("../images/env.jpg");
+.el-ct {
+  background-image: url("../images/e-learn.jpg");
   background-size: cover;
   background-color: rgba(0, 0, 0, 0.8901960784);
   background-blend-mode: darken;
 }
 
-.bs-ct {
-  background-image: url("../images/renew.jpg");
+.pl-ct {
+  background-image: url("../images/personalize.jpg");
   background-size: cover;
   background-color: rgba(0, 0, 0, 0.8901960784);
   background-blend-mode: darken;
 }
 
-.glob-ct {
-  background-image: url("../images/monitor.jpg");
+.lt-ct {
+  background-image: url("../images/tools.jpg");
   background-size: cover;
   background-color: rgba(0, 0, 0, 0.8901960784);
   background-blend-mode: darken;
 }
-
 
 footer {
   background-image: url("../images/home.jpg");
