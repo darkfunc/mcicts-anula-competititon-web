@@ -56,9 +56,9 @@ By Mahanama College ICT Soiety, the website was created. Our website is unique, 
 
 ### **Developers**
 
-- [Sihilel Himsara](htttps://github.com/sihilelh)
+- [Sihilel Himsara](https://github.com/sihilelh)
 
-- [Sithika Pethmin](htttps://github.com/clerov)
+- [Sithika Pethmin](https://github.com/clerov)
 
 <br />
 
