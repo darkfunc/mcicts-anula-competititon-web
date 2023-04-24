@@ -1,6 +1,13 @@
 # Uses of ICT (A Website Developed for CONEXION’23)
 
 ---
+<br />
+
+<center>
+
+![MCICTS Logo](./static/images/favicon.ico)
+
+
 
 <br />
 
@@ -9,6 +16,9 @@
 By Mahanama College ICT Soiety, the website was created. Our website is unique, user-friendly, and responsive to mobile devices.
 
 <br />
+
+</center>
+
 
 ---
 
